@@ -1,1 +1,0 @@
-import{h as e}from"./index-4aS1sJZl.js";var t={status:`idle`,meetingId:null,percent:null,ready:!1,waiting:0,sources:[],error:``,note:``},n=e(()=>t);export{n,t};
